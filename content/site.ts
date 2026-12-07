@@ -152,18 +152,18 @@ export const projects: Project[] = [
 
 export const services: ServicePillar[] = [
   {
-    company: "Web, App & Extension Development",
-    role: "Custom Software Engineering & UI/UX",
+    company: "Custom Software Development",
+    role: "Web, App, and tools Developments",
     dates: "Full-Stack Delivery",
     type: "Core Division 01",
     summary:
-      "We design and ship responsive web applications, native Android apps, and custom browser extensions tailored to eliminate operational bottlenecks.",
+      "We design and develop responsive digital solutions, custom applications, and purpose-built software tools that streamline operations, solve business challenges, and eliminate repetitive tasks.",
     bullets: [
-      "Modern Next.js & React web platforms, client portals, and internal operational dashboards.",
-      "Custom Chrome Extensions (Manifest V3) for LMS scraping, DOM automation, and workspace integrations.",
-      "Android mobile applications built with clean UI/UX, local SQLite persistence, and Firebase cloud sync.",
+      "Web-Based Solutions: Development of responsive websites, interactive web applications, client portals, and internal management systems tailored to specific business requirements.",
+      "Custom Software & Tools: Development of purpose-built software programs, browser-based tools, extensions, and standalone applications designed to automate processes, extend existing capabilities, and improve operational efficiency.",
+      "Application Development: Creation of user-friendly desktop and mobile applications with intuitive interfaces, practical functionality, and reliable data management to support different operational needs.",
     ],
-    tags: ["Next.js", "TypeScript", "React", "Android Studio", "Chrome Extensions", "Firebase"],
+    tags: ["JavaScript", "TypeScript", "React", "Next.js", "Vue.js", "Node.js", "PHP", "Python", "HTML5", "CSS3", "Tailwind CSS", "API Integration", "Firebase", "SQL", "SQLite", "Browser Extensions", "UI/UX Design", "Third-Party Integrations", "Custom Software"],
     images: [
       { src: "/images/tshub.png", caption: "Talkstation Class Hub Extension" },
       { src: "/images/tslauncher.png", caption: "Workstation Monitor Utility" },
@@ -190,35 +190,65 @@ export const services: ServicePillar[] = [
   },
   {
     company: "Workflow Automation & IT Systems",
-    role: "n8n Pipelines, AI Agents & Infrastructure",
+    role: "Business Process Automation, AI Systems & IT Infrastructure",
     dates: "Systems Integration",
     type: "Core Division 03",
     summary:
-      "We connect your existing tools into self-running pipelines—eliminating manual data entry, spreadsheet reconciliation, and repetitive administrative tasks.",
+      "We design and implement intelligent automation systems and reliable IT infrastructure that connect business processes, streamline operations, reduce manual workloads, and improve organizational efficiency.",
     bullets: [
-      "End-to-end n8n automation workflows integrating Gmail, Google Sheets, Drive, Notion, and AI classifiers.",
-      "Automated HR resume screening, biometric attendance parsing, and scheduled reporting engines.",
-      "Local-first NAS storage configuration, role-based access control, and multi-branch network reliability.",
+      "Workflow & Process Automation: Development of interconnected automation workflows that handle data processing, system integrations, notifications, document management, and repetitive administrative operations.",
+      "AI-Powered Business Systems: Implementation of intelligent systems for applicant screening, data classification, information processing, attendance monitoring, report generation, and other business operations.",
+      "IT Infrastructure & Systems Management: Configuration and management of network environments, centralized storage systems, access controls, data organization, and interconnected workstations to support secure and reliable business operations.",
     ],
-    tags: ["n8n", "Google Apps Script", "AI Workflows", "Node.js", "NAS & Networking"],
+    tags: [
+  "n8n",
+  "Workflow Automation",
+  "Business Process Automation",
+  "AI Agents",
+  "AI-Powered Classification",
+  "Google Apps Script",
+  "System Integration",
+  "Data Processing",
+  "Document Automation",
+  "HR & Recruitment Automation",
+  "Attendance & Payroll Automation",
+  "Automated Reporting",
+  "NAS & Storage Management",
+  "Network Administration",
+  "Server Management",
+  "Access Control & Security",
+  "IT Infrastructure",
+  "Data Backup & Recovery"
+],
     images: [
       { src: "/images/n8n.png", caption: "AI Resume Screening Pipeline" },
       { src: "/images/attendance.png", caption: "Automated Biometric Payroll Parser" },
     ],
   },
   {
-    company: "Academic & Technical Writing Solutions",
-    role: "Research Structuring, Editing & Documentation",
+    company: "Academic, Technical & Creative Solutions",
+    role: "Research, Documentation, Architectural Drafting & Creative Production",
     dates: "Rapid Turnaround",
     type: "Core Division 04",
     summary:
-      "Structured research support, technical whitepapers, capstone documentation, and rigorous formatting that turn complex findings into clear, publication-grade manuscripts.",
+      "We provide comprehensive academic, technical, architectural, and creative services, transforming research, technical requirements, design concepts, and creative ideas into structured, polished, and professionally presented outputs.",
     bullets: [
-      "Capstone, thesis, and research paper structuring—from problem statements and literature reviews to methodology.",
-      "Technical system documentation, user manuals, SOPs, and software architecture reports.",
+      "Academic Writing & Research: Thesis writing and revision, research paper development, research assistance, chapter and section preparation, assignments, essays, case studies, case analysis, spoken word pieces, and other academic writing projects.",
+     
       "Strict adherence to APA, IEEE, or institutional style guides, citation auditing, and clarity editing.",
     ],
-    tags: ["Academic Writing", "Capstone & Thesis Support", "Technical Docs", "APA / IEEE", "Data Synthesis"],
+    tags: [
+  "Academic Writing",
+  "Thesis Writing & Revision",
+  "Research Assistance",
+  "Research Paper Development",
+  "Academic Editing",
+  "Essays & Assignments",
+  "Case Studies & Analysis",
+  "Spoken Word Writing",
+  "Technical Documentation",
+  "APA & IEEE Formatting",
+],
     images: [
       { caption: "Research & Methodology Structuring" },
       { caption: "Technical SOP & System Documentation" },
@@ -245,16 +275,13 @@ export const services: ServicePillar[] = [
 ];
 
 export const about = {
-  bio: "ForgeDraft Solutions was founded on a simple principle: modern businesses and researchers shouldn't have to hire five separate vendors to ship one cohesive project. By combining software engineering, workflow automation, AutoCAD technical drafting, academic writing precision, and video post-production under one studio, we turn complex ideas into polished, production-ready deliverables.",
+  bio: "ForgeDraft Solutions was founded on a simple principle: businesses and researchers should not need to coordinate multiple vendors to bring one cohesive project to completion. By bringing software development, workflow automation, AutoCAD technical drafting, academic and research support, and commercial video production together under one studio, we provide an integrated approach to turning complex ideas and requirements into polished, reliable, and production-ready deliverables.",
   skills: [
-    "Web & Mobile Development",
-    "AutoCAD Technical Drafting",
-    "n8n & AI Automation",
-    "Academic & Technical Writing",
-    "Video Editing & Motion",
-    "Chrome Extensions",
-    "Network & NAS Architecture",
-    "UI/UX & Brand Systems",
+    "Custom Software Development",
+    "Workflow Automation & IT Systems",
+    "AutoCAD & Technical Drafting",
+    "Academic, Technical & Creative Solutions",
+    "Video Editing & Brand Media",
   ],
   logo: "/images/forgedraft-logo.svg",
 };
